@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.11.0-rc](https://github.com/sonderformat-llc/release-please-prerelease-example/compare/v1.10.13...v1.11.0-rc) (2026-12-28)
+
+
+### Features
+
+* **release:** mark final releases as latest ([64173d5](https://github.com/sonderformat-llc/release-please-prerelease-example/commit/64173d522ab2743e7235c67529dd3cede8be563c))
+
 ## [1.10.13](https://github.com/sonderformat-llc/release-please-prerelease-example/compare/v1.10.12...v1.10.13) (2026-12-28)
 
 
