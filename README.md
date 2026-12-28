@@ -115,7 +115,11 @@ This section provides details on how to extend and modify the configuration file
 
 - **prerelease**: Boolean flag to indicate if this is a prerelease configuration
 
+- **make-latest**: Explicitly asks GitHub to mark releases created with this configuration as the latest release. Set to `true` in the final release configuration; leave it unset for prereleases.
+
 - **prerelease-type**: The type of prerelease to create (e.g., `rc`, `beta`, `alpha`)
+
+- **ignore-pull-request-overrides**: Optional release-please setting, available since `v17.13.0`, to ignore `BEGIN_COMMIT_OVERRIDE` and `BEGIN_VERSION_OVERRIDE` directives in merged pull request descriptions. Consider enabling it only if your release policy should disallow those overrides.
 
 - **versioning**: The versioning strategy to use:
   - `prerelease`: For prerelease versioning (adds suffixes like `-rc.1`)
@@ -136,6 +140,12 @@ This section provides details on how to extend and modify the configuration file
   - `path`: Path to the file
   - `jsonpath`: For JSON files, the path to the version field
   - `marker`: For generic files, a marker pattern to identify version strings
+
+### Release Behavior Notes
+
+`make-latest` applies only when the release-please invocation using that configuration creates a GitHub release. In `.github/workflows/release.yaml`, `prerelease-prep` uses `.github/prerelease-config.json`, while the later `prerelease` job invokes `.github/release-config.json` after an RC is created. The `release` job is currently a placeholder, so ensure the eventual final-release creation step uses `.github/release-config.json` for this setting to control the published release. Prereleases should not be marked latest.
+
+The workflow pins `release-please-action` `v5.0.4`, which depends on release-please `^17.13.1`; it already includes the upstream `make-latest` and `ignore-pull-request-overrides` features, so no action upgrade is needed for them.
 
 ### Customization Examples
 

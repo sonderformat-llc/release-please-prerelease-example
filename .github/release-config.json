@@ -1,6 +1,7 @@
 {
   "release-type": "simple",
   "prerelease": false,
+  "make-latest": true,
   "changelog-sections": [
     { "type": "feat", "hidden": false, "section": "Features" },
     { "type": "fix", "hidden": false, "section": "Bug Fixes" },
