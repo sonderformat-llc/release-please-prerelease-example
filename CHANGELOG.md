@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.13-rc](https://github.com/sonderformat-llc/release-please-prerelease-example/compare/v1.10.12...v1.10.13-rc) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump googleapis/release-please-action ([#127](https://github.com/sonderformat-llc/release-please-prerelease-example/issues/127)) ([f6f4489](https://github.com/sonderformat-llc/release-please-prerelease-example/commit/f6f4489aeb8e74f44d2405f64975105568ffadd5))
+
 ## [1.10.12](https://github.com/sonderformat-llc/release-please-prerelease-example/compare/v1.10.11...v1.10.12) (2026-12-22)
 
 
